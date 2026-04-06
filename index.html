@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iftar Journey - Masjid Raja Haji Fi Sabilillah</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="logo">Iftar Journey</h1>
+            <p class="tagline">Open a window to see the journey</p>
+        </header>
+
+        <!-- Main Window View -->
+        <main class="window-container">
+            <div class="window-frame">
+                <!-- Window Header with Controls -->
+                <div class="window-header">
+                    <div class="window-controls">
+                        <span class="control-btn close"></span>
+                        <span class="control-btn minimize"></span>
+                        <span class="control-btn maximize"></span>
+                    </div>
+                    <div class="location-info">
+                        <span class="location-icon">📍</span>
+                        <span class="location-text" id="locationText">Loading...</span>
+                    </div>
+                    <div class="window-actions">
+                        <button class="action-btn" id="muteBtn">🔊</button>
+                        <button class="action-btn" id="fullscreenBtn">⛶</button>
+                    </div>
+                </div>
+
+                <!-- Window Content (Image/Video) -->
+                <div class="window-content">
+                    <img id="windowImage" src="" alt="Window view">
+                    <div class="loading-overlay" id="loadingOverlay">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+
+                <!-- Window Sill -->
+                <div class="window-sill">
+                    <div class="sill-left">
+                        <span class="view-count" id="viewCount">1,234 views</span>
+                    </div>
+                    <div class="sill-center">
+                        <button class="swap-btn" id="swapBtn">
+                            <span class="swap-icon">🪟</span>
+                            <span>Open new window</span>
+                        </button>
+                    </div>
+                    <div class="sill-right">
+                        <button class="share-btn" id="shareBtn">↗ Share</button>
+                        <div class="share-link-container" id="shareLinkContainer" style="display: none;">
+                            <input type="text" id="shareLinkInput" readonly>
+                            <button id="copyLinkBtn">Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Info Panel -->
+        <div class="info-panel" id="infoPanel">
+            <button class="info-toggle" id="infoToggle">ℹ About this view</button>
+            <div class="info-content" id="infoContent">
+                <h3 id="infoTitle">Masjid Raja Haji Fi Sabilillah</h3>
+                <p id="infoDescription">Cyberjaya, Malaysia</p>
+                <p class="info-note">A beautiful mosque view shared by a visitor</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Click "Open new window" to travel somewhere else</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
